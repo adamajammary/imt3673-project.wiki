@@ -5,12 +5,6 @@ IMT3673 Project - App Ball Game (Android, Java)
 * Code: lab3-expansion
 * Category: game
 
-## Ideas for game objectives
-* [Labyrinth (marble game)](https://en.wikipedia.org/wiki/Labyrinth_(marble_game))
-* Meatball
-* [Agar.io](http://agar.io/)
-* ?
-
 ## Main idea
 
 Create a game using lab 3's ball (using physics to move the ball with acceleration and collision).
