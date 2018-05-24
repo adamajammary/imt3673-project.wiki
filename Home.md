@@ -1,5 +1,6 @@
 # imt3673-project
 IMT3673 Project - App Ball Game (Android, Java)
+Demonstration video: https://www.youtube.com/watch?v=KbJa7TOficU
 
 ## App ball game - Game(3D/2D) (lab 3 expansion)
 * Code: lab3-expansion
